@@ -66,5 +66,26 @@ property_manager_cli/
 - The code is three layers: the command line, the logic and the database.
 
 
+## Running the tests
+
+```
+pip install -r requirements-dev.txt
+pytest
+```
+
+Every test runs against a temporary databased, so your real data is never touched.
+
+The tests check that:
+- a property is saved with the details given
+- a property name can't be used twice
+- an archived property is hidden from the list but kept
+- updating one field leaves the others unchanged
+- creating a lease marks the property occupied
+- terminating a lease makes the property available again
+- a lease can't be created on an archived property
+- a property can't have two active leases
+
+
+
 ## Not built yet
 Rent payments, maintenance request, financial reports and lease renewal.
