@@ -6,7 +6,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = PROJECT_ROOT / "data" / "property_manager.db"
-SCHEMA_PATH = PROJECT_ROOT / "sql" / 'schema.sql'
+SCHEMA_PATH = Path(__file__).resolve().parent / 'schema.sql'
 
 def get_connection():
     DB_PATH.parent.mkdir(exist_ok=True)
