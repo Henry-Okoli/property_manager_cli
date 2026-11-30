@@ -28,7 +28,7 @@ def valid_date(text):
     
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="main.py",
+        prog="property-manager",
         description="Property Management CLI",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
