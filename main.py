@@ -3,7 +3,7 @@ import sqlite3
 from datetime import date
 from decimal import Decimal, InvalidOperation
 from property_manager import db, properties, tenants, leases
-
+from property_manager.seed import seed_database
 
 # convert decimal amount into pence
 def pounds_to_pence(text):
@@ -123,6 +123,8 @@ def build_parser():
     tenant.add_argument("--id", type=int, help="The tenant number")
 
 
+# seed command
+    subparsers.add_parser("seed", help="Fill the database with sample data")
     return parser
 
 
@@ -309,6 +311,12 @@ def main():
     if args.command == "tenant-leases":
         print_leases(leases.tenant_leases(args.id))
 
+# seed. command
+    if args.command == "seed":
+        if seed_database():
+            print("Sampe data added")
+        else:
+            print("The databese already exist, so nothing was added")
 
 
 
