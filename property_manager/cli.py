@@ -299,7 +299,7 @@ def main():
         try:
            leases.terminate_lease(args.id)
         except ValueError as error:
-            print(f'Could not terminater the lease: {error}.')
+            print(f'Could not terminate the lease: {error}.')
         else:
             print(f'Lease {args.id} terminated.')
 
@@ -314,9 +314,9 @@ def main():
 # seed. command
     if args.command == "seed":
         if seed_database():
-            print("Sampe data added")
+            print("Sample data added")
         else:
-            print("The databese already exist, so nothing was added")
+            print("The databese already has data, so nothing was added")
 
 
 
