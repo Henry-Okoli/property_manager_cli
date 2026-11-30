@@ -1,0 +1,22 @@
+
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Okoli-property-manager"
+version = "0.1.0"
+description = "A command line tool for manager rental property, tenants and leases."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Henry Okoli"}]
+
+[project.scripts]
+property-manager = "property_manager.cli:main"
+
+[tool.setuptools]
+packages = ["property_manager"]
+
+[tool.setuptools.package-data]
+property_manager = ["schema.sql"]
