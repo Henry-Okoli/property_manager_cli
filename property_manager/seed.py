@@ -25,7 +25,7 @@ def seed_database():
     if not database_is_empty():
         return False
 
-    flat_1 = add_property("Flat 1", "12 Oak Street", 8500, bedrooms=2)
+    flat_1 = add_property("Flat 1", "12 Oak Street", 85000, bedrooms=2)
     add_property("Flat 2", "5 High Street Edinburgh", 7250, bedrooms=3)
     add_property("Flat 3", "10 Highland Street, Street", 7000, bedrooms=1)
 

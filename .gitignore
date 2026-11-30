@@ -4,3 +4,6 @@ __pycache__/
 .DS_Store
 data/
 .pytest_cache/
+dist/
+build/
+*.egg-info/
